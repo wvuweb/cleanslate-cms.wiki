@@ -140,7 +140,7 @@ Our RSS feed looks a little something like this:
 
       <item>
         <link><r:article:path /></link>
-        <title><r:page:name /></title>
+        <title><![CDATA[<r:page:name />]]></title>
         <description><![CDATA[<r:article:content name="article-lede" />]]></description>
         <pubDate><r:date_format format="httpdate" value="{article:published_at}" /></pubDate>
         <guid><r:article:path /></guid>
