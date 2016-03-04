@@ -293,7 +293,7 @@ Finally, we insert that button, which is really a modification of the same code 
 ## Creating Global Variables
 In your second theme that we're pulling the blog articles to, open the `config.yml` file and create some global custom data fields. If you're not sure how to do that, check out [this article in the CleanSlate CMS site](http://cleanslatecms.wvu.edu/how-to/theme-development/custom-data). [Example](https://stash.development.wvu.edu/projects/CST/repos/engineering-departments/browse/config.yml)
 
-They can be anything you want, but should still be fairly simple to remember. We'll call it `department_news_url`
+They can be anything you want, but should still be fairly simple to remember. We'll call it `department_news_rss_url`
 
 ## Calling the variable
 
